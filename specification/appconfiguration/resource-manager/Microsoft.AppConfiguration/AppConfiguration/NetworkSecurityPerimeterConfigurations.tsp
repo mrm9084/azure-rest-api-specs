@@ -11,6 +11,9 @@ using TypeSpec.Rest;
 using TypeSpec.Versioning;
 
 namespace Microsoft.AppConfiguration;
+/**
+ * Network security perimeter (NSP) configuration resource.
+ */
 @parentResource(ConfigurationStore)
 @added(Versions.v2025_08_01_preview)
 model NetworkSecurityPerimeterConfiguration

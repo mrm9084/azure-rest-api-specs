@@ -17,6 +17,11 @@ using Azure.ClientGenerator.Core;
   "javascript,python"
 );
 
+// Allocation collection names for all SDK languages; wire names stay unchanged.
+@@clientName(FeatureFlagAllocation.group, "groupAllocations");
+@@clientName(FeatureFlagAllocation.percentile, "percentileAllocations");
+@@clientName(FeatureFlagAllocation.user, "userAllocations");
+
 // Rename mappings for C#
 @@clientName(ApiKey.lastModified, "LastModifiedOn", "csharp");
 @@clientName(ApiKey.readOnly, "IsReadOnly", "csharp");
@@ -141,6 +146,9 @@ using Azure.ClientGenerator.Core;
   "csharp"
 );
 @@clientName(FeatureFlagVariantDefinition, "FeatureFlagVariant", "csharp");
+@@clientName(FeatureFlagProperties.enabled, "IsEnabled", "csharp");
+@@clientName(FeatureFlagTelemetryConfiguration.enabled, "IsEnabled", "csharp");
+@@clientName(FeatureFlagProperties.lastModified, "LastModifiedOn", "csharp");
 @@clientName(
   OperationsOperationGroup.checkNameAvailability,
   "CheckAppConfigurationNameAvailability",
@@ -164,6 +172,11 @@ using Azure.ClientGenerator.Core;
 @@clientName(
   NetworkSecurityPerimeterConfigurations.listByConfigurationStore,
   "GetNetworkSecurityPerimeterConfigurations",
+  "csharp"
+);
+@@clientName(
+  NetworkSecurityPerimeterConfiguration,
+  "AppConfigurationNetworkSecurityPerimeterConfiguration",
   "csharp"
 );
 @@alternateType(
@@ -226,6 +239,28 @@ using Azure.ClientGenerator.Core;
 @@clientName(
   Azure.ResourceManager.CommonTypes.IssueType,
   "AppConfigurationIssueType",
+  "csharp"
+);
+
+// Local NSP types introduced in 2026-09-01-preview; keep the 1.5.0-beta.2 C# shapes.
+@@clientName(
+  Microsoft.AppConfiguration.IssueType,
+  "AppConfigurationIssueType",
+  "csharp"
+);
+@@clientName(
+  Microsoft.AppConfiguration.Severity,
+  "AppConfigurationSeverity",
+  "csharp"
+);
+@@alternateType(
+  Microsoft.AppConfiguration.NetworkSecurityPerimeter.location,
+  Azure.Core.azureLocation,
+  "csharp"
+);
+@@alternateType(
+  Microsoft.AppConfiguration.NetworkSecurityPerimeter.perimeterGuid,
+  Azure.Core.uuid,
   "csharp"
 );
 

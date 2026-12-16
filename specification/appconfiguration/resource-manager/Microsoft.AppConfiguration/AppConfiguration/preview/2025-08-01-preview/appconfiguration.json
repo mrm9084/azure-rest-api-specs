@@ -2777,7 +2777,7 @@
     },
     "NetworkSecurityPerimeterConfiguration": {
       "type": "object",
-      "description": "Concrete proxy resource types can be created by aliasing this type using a specific property type.",
+      "description": "Network security perimeter (NSP) configuration resource.",
       "properties": {
         "properties": {
           "$ref": "../../../../../../common-types/resource-management/v5/networksecurityperimeter.json#/definitions/NetworkSecurityPerimeterConfigurationProperties",

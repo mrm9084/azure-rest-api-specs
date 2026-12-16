@@ -2962,6 +2962,7 @@
           "items": {
             "$ref": "#/definitions/FeatureFlagPercentileAllocation"
           },
+          "x-ms-client-name": "percentileAllocations",
           "x-ms-identifiers": [
             "variant"
           ]
@@ -2972,6 +2973,7 @@
           "items": {
             "$ref": "#/definitions/FeatureFlagUserAllocation"
           },
+          "x-ms-client-name": "userAllocations",
           "x-ms-identifiers": [
             "variant"
           ]
@@ -2982,6 +2984,7 @@
           "items": {
             "$ref": "#/definitions/FeatureFlagGroupAllocation"
           },
+          "x-ms-client-name": "groupAllocations",
           "x-ms-identifiers": [
             "variant"
           ]
@@ -3605,7 +3608,7 @@
     },
     "NetworkSecurityPerimeterConfiguration": {
       "type": "object",
-      "description": "Concrete proxy resource types can be created by aliasing this type using a specific property type.",
+      "description": "Network security perimeter (NSP) configuration resource.",
       "properties": {
         "properties": {
           "$ref": "#/definitions/NetworkSecurityPerimeterConfigurationProperties",
