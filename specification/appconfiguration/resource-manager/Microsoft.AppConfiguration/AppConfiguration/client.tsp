@@ -136,6 +136,12 @@ using Azure.ClientGenerator.Core;
 @@clientName(SnapshotProperties.created, "CreatedOn", "csharp");
 @@clientName(SnapshotProperties.expires, "ExpireOn", "csharp");
 @@clientName(
+  FeatureFlagFilterParameter,
+  "FeatureFlagFilterParameterEntry",
+  "csharp"
+);
+@@clientName(FeatureFlagVariantDefinition, "FeatureFlagVariant", "csharp");
+@@clientName(
   OperationsOperationGroup.checkNameAvailability,
   "CheckAppConfigurationNameAvailability",
   "csharp"

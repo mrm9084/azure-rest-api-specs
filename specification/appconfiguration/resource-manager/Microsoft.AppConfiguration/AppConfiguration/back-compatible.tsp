@@ -30,6 +30,23 @@ using Microsoft.AppConfiguration;
   ConfigurationStore.properties
 );
 
+#suppress "@azure-tools/typespec-azure-core/no-legacy-usage" "Preserve the GA .NET EncryptionKeyVaultProperties shape."
+@@Azure.ClientGenerator.Core.Legacy.flattenProperty(
+  ConfigurationStoreProperties.encryption,
+  "csharp"
+);
+#suppress "@azure-tools/typespec-azure-core/no-legacy-usage" "Preserve the GA .NET EncryptionKeyVaultProperties shape."
+@@Azure.ClientGenerator.Core.Legacy.flattenProperty(
+  ConfigurationStorePropertiesUpdateParameters.encryption,
+  "csharp"
+);
+@@clientName(
+  EncryptionProperties.keyVaultProperties,
+  "EncryptionKeyVaultProperties",
+  "csharp"
+);
+@@clientName(EncryptionProperties.status, "EncryptionStatus", "csharp");
+
 @@clientName(
   PrivateEndpointConnections.createOrUpdate::parameters.resource,
   "privateEndpointConnection"
